@@ -1,1 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+    <title>Growedge Café | Digital Menu</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f7f7f7;
+            color: #222;
+        }
+
+        header {
+            background: #111827;
+            color: white;
+            text-align: center;
+            padding: 35px 20px;
+        }
+
+        .logo {
+            width: 75px;
+            height: 75px;
+            background: #20d67b;
+            color: #07111f;
+            border-radius: 50%;
+            margin: auto;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 32px;
+        }
+
+        header h1 {
+            margin-top: 15px;
+            font-size: 28px;
+        }
+
+        header p {
+            color: #aeb9c8;
+            margin-top: 5px;
+        }
+
+        .info {
+            background: white;
+            padding: 15px;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            border-bottom: 1px solid #ddd;
+            font-size: 14px;
+        }
+
+        .container {
+            max-width: 700px;
+            margin: auto;
+            padding: 30px 18px;
+        }
+
+        .category {
+            margin-bottom: 35px;
+        }
+
+        .category h2 {
+            margin-bottom: 15px;
+            font-size: 22px;
+        }
+
+        .item {
+            background: white;
+            padding: 18px;
+            margin-bottom: 12px;
+            border-radius: 12px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+        }
+
+        .item h3 {
+            font-size: 16px;
+            margin-bottom: 4px;
+        }
+
+        .item p {
+            font-size: 13px;
+            color: #777;
+        }
+
+        .price {
+            color: #16a765;
+            font-weight: bold;
+            font-size: 16px;
+        }
+
+        .whatsapp {
+            display: block;
+            text-align: center;
+            background: #20d67b;
+            color: #07111f;
+            padding: 15px;
+            border-radius: 10px;
+            font-weight: bold;
+            text-decoration: none;
+            margin-top: 30px;
+        }
+
+        .location {
+            display: block;
+            text-align: center;
+            color: #555;
+            margin-top: 15px;
+            text-decoration: none;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: #888;
+            font-size: 13px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+
+        <div class="logo">
+            🍽️
+        </div>
+
+        <h1>Growedge Café</h1>
+
+        <p>Fresh Food • Great Taste • Good Vibes</p>
+
+    </header>
+
+
+    <div class="info">
+
+        <span>📍 Jabalpur</span>
+
+        <span>🕐 10:00 AM – 11:00 PM</span>
+
+        <span>📞 9876543210</span>
+
+    </div>
+
+
+    <main class="container">
+
+
+        <!-- STARTERS -->
+
+        <section class="category">
+
+            <h2>🥗 Starters</h2>
+
+            <div class="item">
+
+                <div>
+                    <h3>Paneer Tikka</h3>
+                    <p>Grilled cottage cheese with spices</p>
+                </div>
+
+                <div class="price">
+                    ₹220
+                </div>
+
+            </div>
+
+
+            <div class="item">
+
+                <div>
+                    <h3>Veg Spring Roll</h3>
+                    <p>Crispy rolls with fresh vegetables</p>
+                </div>
+
+                <div class="price">
+                    ₹160
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- MAIN COURSE -->
+
+        <section class="category">
+
+            <h2>🍛 Main Course</h2>
+
+            <div class="item">
+
+                <div>
+                    <h3>Butter Paneer</h3>
+                    <p>Creamy tomato gravy with paneer</p>
+                </div>
+
+                <div class="price">
+                    ₹250
+                </div>
+
+            </div>
+
+
+            <div class="item">
+
+                <div>
+                    <h3>Veg Biryani</h3>
+                    <p>Fragrant basmati rice with vegetables</p>
+                </div>
+
+                <div class="price">
+                    ₹180
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- BEVERAGES -->
+
+        <section class="category">
+
+            <h2>🥤 Beverages</h2>
+
+            <div class="item">
+
+                <div>
+                    <h3>Cold Coffee</h3>
+                    <p>Fresh creamy cold coffee</p>
+                </div>
+
+                <div class="price">
+                    ₹120
+                </div>
+
+            </div>
+
+
+            <div class="item">
+
+                <div>
+                    <h3>Fresh Lime Soda</h3>
+                    <p>Refreshing lemon soda</p>
+                </div>
+
+                <div class="price">
+                    ₹80
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <a
+            class="whatsapp"
+            href="https://wa.me/919876543210?text=Hello%20Growedge%20Cafe%2C%20I%20want%20to%20place%20an%20order."
+        >
+            💬 Order / Enquire on WhatsApp
+        </a>
+
+
+        <a
+            class="location"
+            href="https://maps.google.com"
+            target="_blank"
+        >
+            📍 View Location on Google Maps
+        </a>
+
+    </main>
+
+
+    <footer>
+
+        Digital Menu powered by
+        <strong>Growedge Digital</strong>
+
+    </footer>
+
+</body>
+</html>
